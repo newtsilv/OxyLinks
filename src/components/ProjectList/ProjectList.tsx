@@ -20,7 +20,12 @@ export function ProjectList({ projects }: ProjectListProps) {
     <section className="space-y-6" aria-label="Lista de projetos">
       <SearchBar value={query} onChange={setQuery} />
 
-      <div className="flex items-center justify-between gap-4 text-sm text-slate-500">
+      <div
+        className="flex items-center justify-between gap-4 text-sm text-slate-500"
+        role="status"
+        aria-live="polite"
+        aria-atomic="true"
+      >
         <p>
           Exibindo <span className="font-semibold text-slate-800">{filteredProjects.length}</span> de <span className="font-semibold text-slate-800">{projects.length}</span> projetos
         </p>
