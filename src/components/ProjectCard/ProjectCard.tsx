@@ -29,7 +29,7 @@ const environmentIcon = (
 
 export function ProjectCard({ project }: ProjectCardProps) {
   return (
-    <article className="group flex flex-col gap-5 rounded-3xl border border-slate-200/80 bg-white/90 p-5 shadow-sm shadow-slate-200/80 backdrop-blur transition duration-200 hover:-translate-y-1 hover:border-purple-200 hover:shadow-xl hover:shadow-purple-100/70 md:flex-row md:items-center md:p-6">
+    <article className="group flex flex-col gap-5 rounded-2xl border border-slate-200/80 bg-white/90 p-5 shadow-sm shadow-slate-200/80 backdrop-blur transition duration-200 hover:-translate-y-1 hover:border-purple-200 hover:shadow-xl hover:shadow-purple-100/70 md:flex-row md:items-center md:p-6">
       <ProjectLogo name={project.name} logo={project.logo} />
 
       <div className="min-w-0 flex-1">
@@ -44,17 +44,17 @@ export function ProjectCard({ project }: ProjectCardProps) {
       <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 md:w-72 md:shrink-0">
         <LinkButton
           href={project.repositoryUrl}
-          label="Repositorio"
+          label="Repositório"
           icon={repositoryIcon}
           variant="primary"
-          ariaLabel={`Repositorio do projeto ${project.name}`}
+          ariaLabel={`Repositório do projeto ${project.name}`}
         />
         {project.productionUrl ? (
           <LinkButton
             href={project.productionUrl}
-            label="Producao"
+            label="Produção"
             icon={productionIcon}
-            ariaLabel={`Producao do projeto ${project.name}`}
+            ariaLabel={`Produção do projeto ${project.name}`}
           />
         ) : null}
         {project.omegaUrl ? (
