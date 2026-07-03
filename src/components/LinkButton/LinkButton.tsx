@@ -11,7 +11,7 @@ type LinkButtonProps = {
 export function LinkButton({ href, label, icon, variant = "secondary", ariaLabel }: LinkButtonProps) {
   const variantClass =
     variant === "primary"
-      ? "border-transparent bg-gradient-to-r from-[#6524B2] to-[#A367EA] text-white shadow-purple-200/80 hover:shadow-purple-300/80"
+      ? "border-transparent bg-gradient-to-r from-[#4C168F] to-[#6524B2] text-white shadow-purple-200/80 hover:shadow-purple-300/80"
       : "border-slate-200 bg-white text-slate-700 shadow-slate-200/70 hover:border-purple-200 hover:text-[#6524B2] hover:shadow-purple-100";
 
   return (
