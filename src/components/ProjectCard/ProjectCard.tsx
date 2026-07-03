@@ -42,10 +42,37 @@ export function ProjectCard({ project }: ProjectCardProps) {
       </div>
 
       <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 md:w-72 md:shrink-0">
-        <LinkButton href={project.repositoryUrl} label="Repositorio" icon={repositoryIcon} variant="primary" />
-        {project.productionUrl ? <LinkButton href={project.productionUrl} label="Producao" icon={productionIcon} /> : null}
-        {project.omegaUrl ? <LinkButton href={project.omegaUrl} label="Omega" icon={environmentIcon} /> : null}
-        {project.melpomeneUrl ? <LinkButton href={project.melpomeneUrl} label="Melpomene" icon={environmentIcon} /> : null}
+        <LinkButton
+          href={project.repositoryUrl}
+          label="Repositorio"
+          icon={repositoryIcon}
+          variant="primary"
+          ariaLabel={`Repositorio do projeto ${project.name}`}
+        />
+        {project.productionUrl ? (
+          <LinkButton
+            href={project.productionUrl}
+            label="Producao"
+            icon={productionIcon}
+            ariaLabel={`Producao do projeto ${project.name}`}
+          />
+        ) : null}
+        {project.omegaUrl ? (
+          <LinkButton
+            href={project.omegaUrl}
+            label="Omega"
+            icon={environmentIcon}
+            ariaLabel={`Omega do projeto ${project.name}`}
+          />
+        ) : null}
+        {project.melpomeneUrl ? (
+          <LinkButton
+            href={project.melpomeneUrl}
+            label="Melpomene"
+            icon={environmentIcon}
+            ariaLabel={`Melpomene do projeto ${project.name}`}
+          />
+        ) : null}
       </div>
     </article>
   );

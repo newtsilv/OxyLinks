@@ -8,7 +8,7 @@ type ProjectLogoProps = {
 };
 
 export function ProjectLogo({ name, logo }: ProjectLogoProps) {
-  if (!logo) {
+  if (!logo || !logo.startsWith("/")) {
     return <EmptyLogo name={name} />;
   }
 
