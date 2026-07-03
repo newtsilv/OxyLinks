@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# OxyLinks
 
-## Getting Started
+OxyLinks e uma aplicacao web para centralizar projetos internos da equipe em um catalogo moderno, semelhante a um Linktree para sistemas, repositorios e ambientes.
 
-First, run the development server:
+## Tecnologias
+
+- Next.js com App Router
+- TypeScript
+- Tailwind CSS
+- pnpm
+- Vitest
+
+## Como executar
+
+Instale as dependencias:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Execute em desenvolvimento:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+pnpm dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Valide o projeto:
 
-## Learn More
+```bash
+pnpm test
+pnpm lint
+pnpm build
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Estrutura principal
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `src/data/projects.ts`: dados mockados dos projetos.
+- `src/lib/projects.ts`: acesso e filtragem dos projetos.
+- `src/types/project.ts`: contrato tipado de projeto.
+- `src/components`: componentes reutilizaveis da interface.
+- `src/app`: rotas, layout e estilos globais do App Router.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Escopo atual
 
-## Deploy on Vercel
+A versao inicial e apenas de visualizacao. Nao possui backend, banco de dados, autenticacao, CRUD, APIs, LocalStorage ou gerenciamento de usuarios.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Evolucao futura
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+A origem dos dados esta isolada em `src/lib/projects.ts`, facilitando a substituicao dos mocks por uma API REST no futuro sem alterar os componentes de interface.
