@@ -1,0 +1,1 @@
+export { EmptyLogo } from "./EmptyLogo";
